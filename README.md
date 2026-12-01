@@ -20,8 +20,8 @@
 | ۵ | طراحی سایت | [`teams/web`](teams/web) | 1.0 | ۵ | ۱۱ | ۱۱۲ KB |
 | ۶ | وردپرس | [`teams/wordpress`](teams/wordpress) | 1.0 | ۵ | ۱۰ | ۵۶ KB |
 | ۷ | تبدیل HTML به قالب Sage | [`teams/html-to-wp-sage`](teams/html-to-wp-sage) | 1.2 | ۱۴ | ۵۵ | ۱۴۷۵ KB |
-| ۸ | فوق‌تخصص سئو وردپرس | [`teams/wp-seo-audit`](teams/wp-seo-audit) | 1.0 | ۱۲ | ۲۶ | ۲۵۶ KB |
-| | **مجموع** | | | **۶۴ ایجنت** | **۱۹۲ فایل** | **۲۵۵۱ KB** |
+| ۸ | فوق‌تخصص سئو وردپرس | [`teams/wp-seo-audit`](teams/wp-seo-audit) | 1.1 | ۱۲ | ۲۷ | ۲۹۲ KB |
+| | **مجموع** | | | **۶۴ ایجنت** | **۱۹۳ فایل** | **۲۶۲۸ KB** |
 
 ---
 
@@ -211,7 +211,7 @@ aiagent.amolnovin/
 
 **قانون طلایی تیم:** هر یافته «**چهارگانه**» دارد — شواهد (اندازه‌گیری عینی) → مکانیسم (چرا رتبه را می‌گیرد) → راه‌کار (دقیق تا سطح تنظیم افزونه/کد) → سنجش (چطور نتیجه را بسنجیم). ورودی فقط یک لینک است و خروجی فقط یک گزارش (`reports/{slug}/AUDIT_REPORT.md` + پوشه‌ی `evidence/`).
 
-فایل‌های کلیدی: [`README.md`](teams/wp-seo-audit/README.md)، پروتکل همکاری [`TEAM.md`](teams/wp-seo-audit/TEAM.md)، مانیفست [`config.json`](teams/wp-seo-audit/config.json)، استاندارد یافته‌ها [`finding-standard.md`](teams/wp-seo-audit/standards/finding-standard.md)، ساختار گزارش [`report-structure.md`](teams/wp-seo-audit/standards/report-structure.md)، چک‌لیست وردپرس [`wp-seo-checklist.md`](teams/wp-seo-audit/knowledge/wp-seo-checklist.md)، پلی‌بوک سئوی AI [`ai-search-playbook.md`](teams/wp-seo-audit/knowledge/ai-search-playbook.md)، موتور شواهد [`audit_kit.py`](teams/wp-seo-audit/scripts/audit_kit.py)، دروازه‌ی QA [`validate_report.py`](teams/wp-seo-audit/scripts/validate_report.py)، قالب گزارش [`AUDIT_REPORT.md`](teams/wp-seo-audit/templates/AUDIT_REPORT.md) و راه‌انداز سریع [`QUICKSTART.md`](teams/wp-seo-audit/prompts/QUICKSTART.md).
+فایل‌های کلیدی: [`README.md`](teams/wp-seo-audit/README.md)، پروتکل همکاری [`TEAM.md`](teams/wp-seo-audit/TEAM.md)، مانیفست [`config.json`](teams/wp-seo-audit/config.json)، استاندارد یافته‌ها [`finding-standard.md`](teams/wp-seo-audit/standards/finding-standard.md)، ساختار گزارش [`report-structure.md`](teams/wp-seo-audit/standards/report-structure.md)، چک‌لیست وردپرس [`wp-seo-checklist.md`](teams/wp-seo-audit/knowledge/wp-seo-checklist.md)، پلی‌بوک سئوی AI [`ai-search-playbook.md`](teams/wp-seo-audit/knowledge/ai-search-playbook.md)، متدهای فرایندی بومی‌شده از OpenSEO (MIT) [`openseo-methods.md`](teams/wp-seo-audit/knowledge/openseo-methods.md)، موتور شواهد [`audit_kit.py`](teams/wp-seo-audit/scripts/audit_kit.py)، دروازه‌ی QA [`validate_report.py`](teams/wp-seo-audit/scripts/validate_report.py)، قالب گزارش [`AUDIT_REPORT.md`](teams/wp-seo-audit/templates/AUDIT_REPORT.md) و راه‌انداز سریع [`QUICKSTART.md`](teams/wp-seo-audit/prompts/QUICKSTART.md).
 
 ---
 
